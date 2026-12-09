@@ -1,0 +1,14 @@
+[
+  {
+    "sensor": "A1",
+    "level": 42
+  },
+  {
+    "sensor": "A2",
+    "level": 65
+  },
+  {
+    "sensor": "A3",
+    "level": 85
+  }
+]
